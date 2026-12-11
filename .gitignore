@@ -1,0 +1,5 @@
+audit.log
+*.log
+.env
+__pycache__/
+*.pyc

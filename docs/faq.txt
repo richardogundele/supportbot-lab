@@ -1,0 +1,16 @@
+Frequently Asked Questions
+
+Q: How long does delivery take?
+A: Standard delivery takes 3-5 working days. Express delivery takes 1-2 working days.
+
+Q: How do I reset my password?
+A: Click "Forgot password" on the login page and follow the link we email you.
+
+Q: Can I cancel an order?
+A: Yes, if it has not shipped yet. Contact support with your order ID.
+
+Q: How do I check my account balance?
+A: Ask support, or log in and open the "My Account" page.
+
+Q: How do I close my account?
+A: Contact support. Closing an account is permanent and cannot be undone.
